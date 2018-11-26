@@ -4,10 +4,11 @@
 
 # API Routes for Elija
 
-- 
+**Request:**
   ```
   GET 'http://127.0.0.1:5000/'
   ```
+**Response:**
 ```
 STATUS_CODE: 200
 {
@@ -16,7 +17,9 @@ STATUS_CODE: 200
 }
 ```
 
-- 
+***
+
+**Request:**
   ```
   GET 'http://127.0.0.1:5000/artefacts',
   params: {
@@ -26,6 +29,7 @@ STATUS_CODE: 200
       "end_date": "2018-11-14T12:54:54.601004"
   }
   ```
+**Response:**
 ```
 STATUS_CODE: 200
 {
@@ -48,11 +52,12 @@ STATUS_CODE: 200
     ]
 }
 ```
-
-- 
+***  
+**Request:**
   ```
   GET 'http://127.0.0.1:5000/artefacts/db20072d-38dc-4226-83ff-f204b4366118?type=image'
   ```
+**Response:**
 ```
 STATUS_CODE: 200
 {
@@ -68,8 +73,8 @@ STATUS_CODE: 200
     "found": true
 }
 ```
-
-- 
+***  
+**Request:**
   ```
   POST 'http://127.0.0.1:5000/artefacts', 
   Header: Content-Type: application/json`, 
@@ -80,6 +85,7 @@ STATUS_CODE: 200
       "file_url": "class_diagram.png"
   }
   ```
+**Response:**
 ```
 STATUS_CODE: 201
 {
@@ -102,8 +108,8 @@ STATUS_CODE: 201
     "result": "created"
 }
 ```
-
-- 
+***  
+**Request:**
   ```
   PUT 'http://127.0.0.1:5000/artefacts/db20072d-38dc-4226-83ff-f204b4366118', 
   Header: Content-Type: application/json`, 
@@ -114,14 +120,16 @@ STATUS_CODE: 201
       "file_url": "class_diagram.png"
   }
   ```
+**Response:**
 ```
 STATUS_CODE: 204
 ```
-
-- 
+***  
+**Request:**
   ```
   DELETE 'http://127.0.0.1:5000/artefacts/db20072d-38dc-4226-83ff-f204b4366118?type=image'
   ```
+Response:**
 ```
 STATUS_CODE: 204
 ```
