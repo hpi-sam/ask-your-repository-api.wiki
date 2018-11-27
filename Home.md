@@ -26,7 +26,9 @@ STATUS_CODE: 200
       "type":"image"    
       "search": "class diagram",
       "start_date": "2018-11-14T12:24:54.601004",
-      "end_date": "2018-11-14T12:54:54.601004"
+      "end_date": "2018-11-14T12:54:54.601004",
+      "offset": 0,
+      "limit": 10
   }
   ```
 **Response:**
