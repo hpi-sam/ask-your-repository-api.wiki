@@ -112,3 +112,16 @@ Response:**
 ```
 STATUS_CODE: 204
 ```
+***  
+**Request:**
+  ```
+  POST 'http://127.0.0.1:5000/images/db20072d-38dc-4226-83ff-f204b4366118/tags', 
+  Header: Content-Type: application/json`, 
+  Body: {
+      "tags": ["New", "Tags"]
+  }
+  ```
+**Response:**
+```
+STATUS_CODE: 204
+```
