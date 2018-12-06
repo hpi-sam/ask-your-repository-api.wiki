@@ -21,9 +21,9 @@ STATUS_CODE: 200
 
 **Request:**
   ```
-  GET 'http://127.0.0.1:5000/artefacts',
+  GET 'http://127.0.0.1:5000/images',
   params: {
-      "type":"image"    
+      "type":"image"
       "search": "class diagram",
       "start_date": "2018-11-14T12:24:54.601004",
       "end_date": "2018-11-14T12:54:54.601004",
@@ -35,91 +35,68 @@ STATUS_CODE: 200
 ```
 STATUS_CODE: 200
 {
-    "results": [
+    "images": [
         {
-            "_id": "db20072d-38dc-4226-83ff-f204b4366118",
-            "_index": "artefact",
-            "_score": 0.5753642,
-            "_source": {
-                "created_at": "2018-11-14T12:41:26.754071",
-                "file_url": "class_diagram.png",
-                "tags": "uml, class diagram, architecture"
-            },
-            "_type": "image",
-            "sort": [
-                0.5753642,
-                1542199286754
-            ]
-        }
+            "id": "b9bd4e1f-c1b5-43d2-b67a-e60a451d355d",
+            "type": "image",
+            "created_at": "2018-12-06T15:30:01.738524",
+            "updated_at": "2018-12-06T15:30:01.738524",
+            "tags": ["some","tags"],
+            "file_date": "2018-12-06T15:30:01.725524",
+            "url": "localhost/ed081844-37bf-4416-8459-08a96d733426_class_diagram.jpg",
+            "score": 0
+        },
     ]
 }
 ```
 ***  
 **Request:**
   ```
-  GET 'http://127.0.0.1:5000/artefacts/db20072d-38dc-4226-83ff-f204b4366118?type=image'
+  GET 'http://127.0.0.1:5000/images/e0469c41-f0c3-419b-bed1-44d19d5fcb24'
   ```
 **Response:**
 ```
 STATUS_CODE: 200
 {
-    "_id": "db20072d-38dc-4226-83ff-f204b4366118",
-    "_index": "artefact",
-    "_source": {
-        "created_at": "2018-11-14T12:41:26.754071",
-        "file_url": "class_diagram.png",
-        "tags": "uml, class diagram, architecture"
-    },
-    "_type": "image",
-    "_version": 1,
-    "found": true
+    "id": "e0469c41-f0c3-419b-bed1-44d19d5fcb24",
+    "created_at": "2018-12-06T15:38:15.101153",
+    "updated_at": "2018-12-06T15:38:15.101153",
+    "type": "image",
+    "tags": [],
+    "file_date": "2018-12-06T15:38:15.087147",
+    "url": "localhost/e657660e-8c4c-4cf8-9b55-a8c395382531_class_diagram.jpg"
 }
 ```
 ***  
 **Request:**
   ```
-  POST 'http://127.0.0.1:5000/artefacts', 
-  Header: Content-Type: application/json`, 
-  Body: {
-      "type": "image",
-      "id": "db20072d-38dc-4226-83ff-f204b4366118",
-      "tags":"uml, class diagram, architecture",
-      "file_url": "class_diagram.png"
-  }
+  POST 'http://127.0.0.1:5000/images', 
+  Header: Content-Type: multipart/form-data`, 
+  data: { "image": BYTESTRING }
   ```
 **Response:**
 ```
 STATUS_CODE: 201
 {
-    "_id": "db20072d-38dc-4226-83ff-f204b4366118",
-    "_index": "artefact",
-    "_primary_term": 1,
-    "_seq_no": 0,
-    "_shards": {
-        "failed": 0,
-        "successful": 1,
-        "total": 2
-    },
-    "_source": {
-        "created_at": "2018-11-14T12:41:26.754071",
-        "file_url": "class_diagram.png",
-        "tags": "uml, class diagram, architecture"
-    },
-    "_type": "image",
-    "_version": 1,
-    "result": "created"
+    {
+        "id": "b9bd4e1f-c1b5-43d2-b67a-e60a451d355d",
+        "created_at": "2018-12-06T15:30:01.738524",
+        "updated_at": "2018-12-06T15:30:01.738524",
+        "type": "image",
+        "file_url": "ed081844-37bf-4416-8459-08a96d733426_Background.jpg",
+        "tags": [],
+        "file_date": "2018-12-06T15:30:01.725524"
+    }
 }
 ```
 ***  
 **Request:**
   ```
-  PUT 'http://127.0.0.1:5000/artefacts/db20072d-38dc-4226-83ff-f204b4366118', 
+  PUT 'http://127.0.0.1:5000/images/db20072d-38dc-4226-83ff-f204b4366118', 
   Header: Content-Type: application/json`, 
   Body: {
-      "type": "image",
-      "id": "db20072d-38dc-4226-83ff-f204b4366118",
-      "tags":"uml, class diagram, architecture",
-      "file_url": "class_diagram.png"
+      "file_url":"anthoer_url",
+      "tags": ["New", "Tags"]
   }
   ```
 **Response:**
@@ -129,7 +106,7 @@ STATUS_CODE: 204
 ***  
 **Request:**
   ```
-  DELETE 'http://127.0.0.1:5000/artefacts/db20072d-38dc-4226-83ff-f204b4366118?type=image'
+  DELETE 'http://127.0.0.1:5000/images/db20072d-38dc-4226-83ff-f204b4366118'
   ```
 Response:**
 ```
