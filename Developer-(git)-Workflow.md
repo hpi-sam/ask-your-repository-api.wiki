@@ -20,7 +20,7 @@ Multiline example:
     - Add fancy dashboard about user actions:
     - Displays status messages, follows and eaten cookies
     ```
-### 3. Open a pull requests  
+### 3. Open a Pull Requests  
 - Open a PR on github and add reviewers
 
 ### 4. Add more commits  
