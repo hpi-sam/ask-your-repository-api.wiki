@@ -1,3 +1,3 @@
-# Elasticsearch Doku
-
-- [Elaticsearch Doku](https://elasticsearch-py.readthedocs.io/en/master/api.html#elasticsearch)
+- [API Routes](https://github.com/hpi-sam/ask-your-repository-api/wiki/API-Routes-for-Elija)
+- [Developer-(git)-Workflow](https://github.com/hpi-sam/ask-your-repository-api/wiki/Developer-(git)-Workflow)
+- [Libraries,-Dependencies-and-Tools](https://github.com/hpi-sam/ask-your-repository-api/wiki/Libraries,-Dependencies-and-Tools)
